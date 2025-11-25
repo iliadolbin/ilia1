@@ -1,0 +1,256 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins, sans-serif;
+}
+
+
+.header {
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #eee;
+    background: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo img {
+    width: 55px;
+}
+.logo-text .sub {
+    font-size: 12px;
+    color: #3b59ff;
+}
+
+.nav {
+    display: flex;
+    gap: 25px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+}
+.nav a.active,
+.nav a:hover {
+    color:hotpink;
+
+}
+
+.search-box {
+    position: relative;
+}
+.search-box input {
+    padding: 7px 35px 7px 10px;
+    border-radius: 20px;
+    border: 1px solid #aaa;
+}
+.search-icon {
+    position: absolute;
+    right: 10px;
+    top: 6px;
+}
+
+
+.menu-toggle {
+    display: none;
+}
+.hamburger {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+
+.hero {
+    width: 100%;
+}
+.hero-image {
+    position: relative;
+}
+.hero-image img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 8%;
+    transform: translateY(-50%);
+    max-width: 450px;
+    color: white;
+}
+.hero-content h1 {
+    font-size: 40px;
+    font-weight: 800;
+}
+.hero-content p {
+    margin: 20px 0;
+    line-height: 1.6;
+}
+.btn {
+    padding: 12px 25px;
+    background: white;
+    color: #333;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 30px;
+}
+.btn:hover {
+    color: white;
+}
+
+
+@media (max-width: 900px) {
+
+    .hamburger {
+        display: block;
+    }
+
+    .nav {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 20px;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        border-bottom: 2px solid #eee;
+        transform: none;
+    }
+
+
+    .menu-toggle:checked + .hamburger + .nav {
+        display: flex;
+    }
+
+    .hero-content {
+        left: 50%;
+        transform: translate(-50%, -50%);
+        text-align: center;
+        width: 85%;
+    }
+
+    .search-box {
+        display: none;
+    }
+}
+
+.hero {
+    display: flex;
+    justify-content: flex-end;
+}
+
+
+.hero-image {
+    position: relative;
+    width: 100%;
+}
+
+
+.hero-image img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 8%;
+    transform: translateY(-50%);
+    max-width: 450px;
+    color: #FFFFFF;
+}
+
+.hero-content h1 {
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+.hero-content p {
+    margin: 20px 0;
+    line-height: 1.5;
+}
+
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: transparent;
+    border-radius: 30px;
+    border: 1px solid whitesmoke;
+    text-decoration: none;
+    color: white;
+    font-weight: 700;
+}
+
+
+
+@media (max-width: 900px) {
+
+    .hamburger {
+        display: block;
+    }
+
+    .nav {
+        position: absolute;
+        top: 70px;
+        right: 0;
+        background: white;
+        width: 200px;
+        padding: 20px;
+        border-left: 2px solid #eee;
+        border-bottom: 2px solid #eee;
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu-toggle:checked + .hamburger + .nav {
+        display: flex;
+    }
+
+
+    .hero-content {
+        left: 50%;
+        transform: translate(-50%, -50%);
+        text-align: center;
+        width: 80%;
+    }
+}
